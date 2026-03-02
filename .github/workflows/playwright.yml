@@ -19,9 +19,9 @@ jobs:
       run: npx playwright install --with-deps
     - name: Run Playwright tests
       env:
-        process.env.SF_url : ${{ secrets.SF_url }}
-        process.env.SF_username : ${{ secrets.SF_username }}
-        process.env.SF_password : ${{secrets.SF_password}}
+        SF_URL : ${{ secrets.SF_URL }}
+        SF_USERNAME : ${{ secrets.SF_USERNAME }}
+        SF_PASSWORD : ${{secrets.SF_PASSWORD }}
 
       run: npx playwright test
     - uses: actions/upload-artifact@v4
